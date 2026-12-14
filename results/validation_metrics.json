@@ -1,0 +1,27 @@
+{
+  "validation": {
+    "strategy": "chronological_grouped",
+    "fit_rows": 8679,
+    "validation_rows": 2096,
+    "procedure_group_overlap_rows": 0
+  },
+  "models": {
+    "median_baseline": {
+      "rmsle": 2.608644292779607,
+      "mae": 662632.5743145659
+    },
+    "ridge": {
+      "rmsle": 1.012058616322721,
+      "mae": 970171.791158827
+    },
+    "random_forest": {
+      "rmsle": 0.44201781033629545,
+      "mae": 135721.3213092
+    },
+    "gradient_boosting": {
+      "rmsle": 0.45394459409194454,
+      "mae": 183346.79743164513
+    }
+  },
+  "selected_model": "random_forest"
+}

@@ -1,0 +1,226 @@
+{
+  "files": {
+    "tenders_train": {
+      "rows": 10775,
+      "duplicate_record_id": 0,
+      "missingness": {
+        "record_id": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "procedure_group_id": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "publication_date": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "cpv_code": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "nuts_code": {
+          "count": 2086,
+          "rate": 0.19359628770301623
+        },
+        "procurement_method": {
+          "count": 1,
+          "rate": 9.280742459396752e-05
+        },
+        "procedure_type": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "contract_category": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "buyer_name": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "buyer_country": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "tender_deadline": {
+          "count": 114,
+          "rate": 0.010580046403712297
+        },
+        "framework_types": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "number_of_lots": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "minimum_employees": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "minimum_annual_turnover_eur": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "minimum_company_age_years": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_9001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_14001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_45001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_50001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_27001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "planned_contract_duration_days": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "company_headquarters_region": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "two_seater_company_cars": {
+          "count": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "awards_train": {
+      "rows": 10775,
+      "duplicate_record_id": 0,
+      "record_id_set_matches_tenders_train": true
+    },
+    "tenders_test": {
+      "rows": 5000,
+      "duplicate_record_id": 0,
+      "missingness": {
+        "record_id": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "procedure_group_id": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "publication_date": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "cpv_code": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "nuts_code": {
+          "count": 867,
+          "rate": 0.1734
+        },
+        "procurement_method": {
+          "count": 1,
+          "rate": 0.0002
+        },
+        "procedure_type": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "contract_category": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "buyer_name": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "buyer_country": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "tender_deadline": {
+          "count": 130,
+          "rate": 0.026
+        },
+        "framework_types": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "number_of_lots": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "minimum_employees": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "minimum_annual_turnover_eur": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "minimum_company_age_years": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_9001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_14001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_45001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_50001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "requires_iso_27001": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "planned_contract_duration_days": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "company_headquarters_region": {
+          "count": 0,
+          "rate": 0.0
+        },
+        "two_seater_company_cars": {
+          "count": 0,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "target_train": {
+    "min": 1.0,
+    "median": 246580.34,
+    "mean": 1044640.5855371543,
+    "p90": 1669272.642,
+    "p95": 3133704.975999998,
+    "p99": 9480398.221600004,
+    "max": 712689493.0
+  },
+  "linkage": {
+    "train_test_record_id_overlap": 0,
+    "train_test_procedure_group_overlap": 0
+  }
+}
